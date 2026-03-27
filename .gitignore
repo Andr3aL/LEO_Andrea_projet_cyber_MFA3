@@ -1,0 +1,10 @@
+# Dépendances Node.js
+node_modules/
+
+# Base de données SQLite
+app.db
+app.db-shm
+app.db-wal
+
+# Variables d'environnement
+.env

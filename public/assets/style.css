@@ -1,0 +1,85 @@
+/* === Fond dégradé === */
+body {
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+}
+
+/* === Carte glassmorphism === */
+.glass-card {
+    background: rgba(255,255,255,0.07);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+}
+
+/* === Step dots === */
+.step-dot {
+    width: 10px; height: 10px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.15);
+    transition: all 0.3s;
+}
+.step-dot.active { background: #7c4dff; box-shadow: 0 0 8px #7c4dff; }
+.step-dot.done { background: #00e676; }
+
+/* === Bouton principal violet === */
+.btn-primary {
+    background: linear-gradient(135deg, #7c4dff, #651fff) !important;
+    border: none !important;
+}
+
+/* === Input focus violet === */
+.form-control:focus {
+    border-color: #7c4dff !important;
+    box-shadow: 0 0 0 0.2rem rgba(124,77,255,0.25) !important;
+}
+.form-control::placeholder { color: #666; }
+
+/* === Messages === */
+.message {
+    text-align: center;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+    font-size: 0.9rem;
+    display: none;
+}
+.message.error { display: block; background: rgba(244,67,54,0.2); color: #ff5252; }
+.message.success { display: block; background: rgba(0,230,118,0.15); color: #00e676; }
+.message.info { display: block; background: rgba(124,77,255,0.15); color: #b388ff; }
+
+/* === Steps show/hide === */
+.step { display: none; }
+.step.active { display: block; }
+
+/* === Logs === */
+.logs-panel { display: none; }
+.logs-panel.visible { display: block; }
+
+.logs-scroll {
+    max-height: 400px;
+    overflow-y: auto;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.logs-table { font-size: 0.78rem; }
+.logs-table th {
+    color: #7c4dff !important;
+    position: sticky;
+    top: 0;
+    background: #1a1a2e !important;
+}
+
+/* === Tags pour les logs === */
+.tag {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 0.72rem;
+    font-weight: 600;
+}
+.tag-success { background: rgba(0,230,118,0.2); color: #00e676; }
+.tag-fail { background: rgba(244,67,54,0.2); color: #ff5252; }
+.tag-info { background: rgba(124,77,255,0.15); color: #b388ff; }
+.tag-logout { background: rgba(255,152,0,0.2); color: #ffb74d; }
